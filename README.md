@@ -1,5 +1,9 @@
 # Boost make.fun's newest posts on X
 
+[![make.fun · boost-x-daily-20261219-2000](https://make.fun/badge/boost-x-daily-20261219-2000.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261219-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261219-2000/Erwansyah88/boost-x-daily-20261219-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261219-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261219-2000/Erwansyah88/boost-x-daily-20261219-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261219-2000)
+
 [![make.fun bounty](https://img.shields.io/badge/make.fun-boost--x--daily--20261219--2000-100%20USD-brightgreen)](https://make.fun/bounty/boost-x-daily-20261219-2000)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Node 22](https://img.shields.io/badge/node-22%2B-green)](https://nodejs.org/)
